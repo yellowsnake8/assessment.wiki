@@ -12,5 +12,5 @@ Welcome to the assessment wiki!
 ## マークダウンの使い方ーーーーー
 
 **太字**<br>
-<b>*イタリック体*</b>
+<b>*イタリック体*</b><br>
 HTMLタグも使える

@@ -8,3 +8,8 @@ Welcome to the assessment wiki!
 ## 診断結果
 
 [こちら](Results)
+
+## マークダウンの使い方ーーーーー
+
+**太字**
+*イタリック体*

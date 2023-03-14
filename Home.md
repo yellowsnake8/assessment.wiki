@@ -14,3 +14,9 @@ Welcome to the assessment wiki!
 **太字**<br>
 <b>*イタリック体*</b><br>
 HTMLタグも使える
+
+<ul>
+ <li>カレー粉
+ <li>豚肉
+ <li>玉ねぎ
+</ul>

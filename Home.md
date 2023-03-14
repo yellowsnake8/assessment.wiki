@@ -13,3 +13,4 @@ Welcome to the assessment wiki!
 
 **太字**<br>
 *イタリック体*
+HTMLタグも使える

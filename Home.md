@@ -12,7 +12,7 @@ Welcome to the assessment wiki!
 ## マークダウンの使い方ーーーーー
 
 **太字**<br>
-<b>*イタリック体*</b><br>
+*イタリック体*<br>
 HTMLタグも使える
 
 <ul>

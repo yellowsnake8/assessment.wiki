@@ -11,5 +11,5 @@ Welcome to the assessment wiki!
 
 ## マークダウンの使い方ーーーーー
 
-**太字**
+**太字**<br>
 *イタリック体*
